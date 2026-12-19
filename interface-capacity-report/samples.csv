@@ -1,0 +1,4 @@
+device,interface,timestamp,speed_mbps,rx_bytes,tx_bytes,rx_errors,tx_errors
+lab-sw,Gi0/1,2026-12-01T08:00:00Z,100,1000,2000,1,0
+lab-sw,Gi0/1,2026-12-01T08:01:00Z,100,75001000,150002000,3,0
+lab-sw,Gi0/1,2026-12-01T08:02:00Z,100,100,200,0,0
